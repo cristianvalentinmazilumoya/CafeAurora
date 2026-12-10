@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalitzar la comanda · Café Aurora</title>
+    <meta name="description" content="Finalitza la teva comanda a Café Aurora: deixa'ns el nom, el telèfon i el correu, tria l'hora de recollida i passa a buscar-la al local.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Café Aurora</a>
+
+        <nav>
+            <a href="index.html">Inici</a>
+            <a href="carta.html">Carta</a>
+            <a href="nosaltres.html">Nosaltres</a>
+            <a href="contacte.html">Contacte</a>
+        </nav>
+
+        <a href="#comanda" class="boto">La meva comanda (0)</a>
+    </header>
+
+    <main>
+
+        <section class="dues-columnes">
+            <div>
+                <p class="etiqueta">Finalitzar la comanda</p>
+                <h1>Ja gairebé està</h1>
+                <p>Deixa'ns les teves dades i tria a quina hora passaràs a recollir-la.</p>
+
+                <form>
+                    <div class="fila">
+                        <div class="camp">
+                            <label for="nom">Nom</label>
+                            <input type="text" id="nom" name="nom" placeholder="El teu nom" required>
+                        </div>
+                        <div class="camp">
+                            <label for="telefon">Telèfon</label>
+                            <input type="tel" id="telefon" name="telefon" placeholder="600 000 000" required>
+                        </div>
+                    </div>
+
+                    <div class="camp">
+                        <label for="correu">Correu electrònic</label>
+                        <input type="email" id="correu" name="correu" placeholder="tu@correu.com" required>
+                    </div>
+
+                    <div class="camp">
+                        <label for="hora">Hora de recollida</label>
+                        <select id="hora" name="hora">
+                            <option value="aviat">El més aviat possible</option>
+                            <option value="30">D'aquí a 30 minuts</option>
+                            <option value="60">D'aquí a 1 hora</option>
+                            <option value="120">D'aquí a 2 hores</option>
+                        </select>
+                    </div>
+
+                    <div class="camp">
+                        <label for="notes">Notes (opcional)</label>
+                        <textarea id="notes" name="notes" placeholder="Sense sucre, llet de civada…"></textarea>
+                    </div>
+
+                    <div class="casella">
+                        <input type="checkbox" id="privacitat" name="privacitat" required>
+                        <label for="privacitat">Accepto la <a href="privacitat.html">política de privacitat</a></label>
+                    </div>
+
+                    <button type="submit" class="boto">Confirmar la comanda</button>
+                </form>
+            </div>
+
+            <div class="targeta resum">
+                <h2>Resum de la comanda</h2>
+                <ul>
+                    <li>
+                        <div>
+                            <h3>Flat white × 2</h3>
+                            <p>Doble shot, llet sedosa</p>
+                        </div>
+                        <span>6,40 €</span>
+                    </li>
+                    <li>
+                        <div>
+                            <h3>Croissant × 1</h3>
+                            <p>Mantega i massa mare</p>
+                        </div>
+                        <span>2,80 €</span>
+                    </li>
+                </ul>
+
+                <p class="total">Total <span>9,20 €</span></p>
+                <p class="avis">Recollida al local. T'avisarem quan estigui llesta.</p>
+                <a href="carta.html" class="tornar">← Tornar a la carta</a>
+            </div>
+        </section>
+
+    </main>
+
+    <aside id="comanda">
+        <h2>La teva comanda</h2>
+        <a href="#" class="tancar">Tancar ✕</a>
+
+        <ul>
+            <li>
+                <h3>Flat white</h3>
+                <p>Doble shot, llet sedosa</p>
+                <div class="quantitat">
+                    <button aria-label="Treure un Flat white">−</button>
+                    <span>2</span>
+                    <button aria-label="Afegir un Flat white">+</button>
+                </div>
+                <span>6,40 €</span>
+            </li>
+            <li>
+                <h3>Croissant</h3>
+                <p>Mantega i massa mare</p>
+                <div class="quantitat">
+                    <button aria-label="Treure un Croissant">−</button>
+                    <span>1</span>
+                    <button aria-label="Afegir un Croissant">+</button>
+                </div>
+                <span>2,80 €</span>
+            </li>
+        </ul>
+
+        <p class="total">Total <span>9,20 €</span></p>
+
+        <a href="comanda.html" class="boto">Fer la comanda</a>
+        <p class="avis">Recollida al local. T'avisarem quan estigui llesta.</p>
+    </aside>
+
+    <footer>
+        <div class="peu">
+            <div>
+                <h2>Café Aurora</h2>
+                <address>
+                    Carrer de l'Aurora, 12 · 08001 Barcelona<br>
+                    <a href="tel:+34600000000">+34 600 000 000</a><br>
+                    <a href="mailto:hola@cafeaurora.es">hola@cafeaurora.es</a>
+                </address>
+            </div>
+
+            <div>
+                <h2>Enllaços</h2>
+                <nav>
+                    <a href="carta.html">Carta</a>
+                    <a href="nosaltres.html">Nosaltres</a>
+                    <a href="contacte.html">Contacte</a>
+                    <a href="privacitat.html">Política de privacitat</a>
+                </nav>
+            </div>
+        </div>
+
+        <p class="copyright">© 2026 Café Aurora</p>
+    </footer>
+
+</body>
+</html>
